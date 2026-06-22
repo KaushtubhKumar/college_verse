@@ -144,6 +144,7 @@ async function main() {
 }
 
 main()
+  .then(() => seedCommunities())
   .catch(console.error)
   .finally(() => prisma.$disconnect());
 
@@ -227,4 +228,4 @@ async function seedCommunities() {
   console.log(`✅ Seeded ${communities.length} communities`);
 }
 
-seedCommunities().catch(console.error);
+// seedCommunities().catch(console.error);
